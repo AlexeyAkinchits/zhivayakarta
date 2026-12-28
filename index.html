@@ -12,6 +12,10 @@
     .card { background: #1f1914; border: 1px solid #6b5230; border-radius: 10px; padding: 24px 28px; margin-bottom: 22px; }
     h2 { color: #e8bc66; margin-top: 0; font-size: 1.35rem; }
     a { color: #f0c975; text-decoration: none; border-bottom: 1px solid rgba(240,201,117,0.35); }
+    .yt-icon { margin-right: 10px; vertical-align: middle; }
+    .card p { overflow-wrap: anywhere; }
+    .card p:last-child { margin-bottom: 0; }
+    @media (max-width: 520px) { .wrap { padding: 28px 17px; } .card { padding: 18px; } h1 { font-size: 2rem; } }
     a:hover { border-bottom-color: #f0c975; }
     ul { padding-left: 20px; }
     li { margin: 8px 0; }
@@ -23,21 +27,22 @@
     <h1>Живая карта</h1>
     <p class="sub">Историко-документальный канал: анимированные карты, разборы сражений, тактические трёхмерные макеты и историческая музыка.</p>
 
+    <div class="card" id="storozh" lang="en">
+      <h2>Zhivaya Karta storozh</h2>
+      <p>The owner of the <a href="https://www.youtube.com/@zhivayakarta">Zhivaya Karta channel</a> uses this private desktop tool to read discussions, reply as the channel, moderate comments and review video performance through YouTube API Services. Google Gemini can help draft replies using selected comments. The tool can post them automatically under rules set by the owner.</p>
+      <p><a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="./terms.html">Terms of Service</a> &nbsp;·&nbsp; <a href="./privacy.html#ru" lang="ru">О приложении и данных зрителей</a></p>
+      <p>Contact &nbsp;<a href="mailto:monogamingo@gmail.com">monogamingo@gmail.com</a></p>
+    </div>
+
     <div class="card">
       <h2>Официальные площадки канала</h2>
       <ul>
-        <li><a href="https://www.youtube.com/@zhivayakarta">YouTube — @zhivayakarta</a></li>
+        <li><a href="https://www.youtube.com/@zhivayakarta"><img class="yt-icon" width="27" height="19" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAATCAYAAABhh3Y4AAAACXBIWXMAAAsSAAALEgHS3X78AAABRElEQVRIibWVv0vDQBSAvwtRqiDNIASdKoKTYMD8AcE/QAdnJ1dFB1fBUeti9w51EQSHzk75AyJWdBUyVQqCKYJWl+fQ/FKQ5lryTXfv7r0P7rh3SkRIUa4DOEAtC+IAFqOJgE5uHgIdJEhjSkRAuRbgA2sFiuryAHhIEBlxoF2SiLjuBYAS1i3grSRRhgTKYHgn5aNcxxi9K6a2CNsbHxPoLAPwiskW4KY+y+N1D2dlbJkeq8s291fQPH7FmtPJ1DjGv+xuzdO7/eRoZ1A0ZXwZwPTUDOcHlaJCcyLZ03OP/bqNf1cpT/b1PWCvLjTbtk6aybCnFefsss9pq0r0rpUG+Ca/m+f/hC+wtAlht6prSSh+jGF3XEdClHR9Gb13IvpIkD7qRsmyFmTv7KREYQMJDiH5PPMo18vNPPTx05EEfn7hB9xKV+LKlsbVAAAAAElFTkSuQmCC" alt="">YouTube — @zhivayakarta</a></li>
         <li><a href="https://vk.ru/zhivayakarta">ВКонтакте — vk.ru/zhivayakarta</a></li>
         <li><a href="https://t.me/zhivayakarta">Telegram — @zhivayakarta</a></li>
         <li><a href="https://rutube.ru/channel/81927321/">Rutube — Живая карта</a></li>
         <li><a href="https://dzen.ru/id/6ac6428e6586c5066197bd2e">Дзен — Живая карта</a></li>
       </ul>
-    </div>
-
-    <div class="card">
-      <h2>О служебном приложении Zhivaya Karta storozh</h2>
-      <p>Приложение <strong>Zhivaya Karta storozh</strong> является внутренним инструментом автора канала «Живая карта» для публикации видеоматериалов, обновления описаний и модерации комментариев на собственном канале YouTube через YouTube Data API v3.</p>
-      <p>Связь с владельцем канала: <a href="mailto:monogamingo@gmail.com">monogamingo@gmail.com</a></p>
     </div>
 
     <footer>
